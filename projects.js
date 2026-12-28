@@ -141,6 +141,8 @@ const projects = [
       'For our MAE 3050 glider competition, Rishabh Dholakia, Timothy Duffy and I designed a wooden glider inspired by the unpowered gliders the Navy launches to carry small sensors. The goal was to stay in the air as long as possible while crossing more than 20 m in Duffield Hall. (We won!!)',
       { h: 'Our Approach' },
       'We wanted a slow, steady flight and a design simple enough to build the way we drew it. We picked a NACA 4412 airfoil with a 1.5 m span and 0.178 m chord, then estimated C<sub>L</sub> = 0.402 and C<sub>D</sub> = 0.0197 at 4 m/s.',
+      { h: 'My Role' },
+      'I Worked with a teammate in XFLR5 to set the plane layout, including the wing placement. I helped with a lot of the manufacturing: laser cutting the wood for the fuselage and airfoils.',
       { h: 'Stability' },
       'A long fuselage gave us a big moment arm, so we could balance the plane without much nose weight. Our static margin was 0.0955, with the center of gravity 0.079 m behind the leading edge.',
       { h: 'Build' },
