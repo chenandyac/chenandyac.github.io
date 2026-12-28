@@ -116,7 +116,7 @@ const projects = [
     summary: 'A 6061 aluminum wrench designed for high deflection at 600 in-lbf.',
     more: [
       { h: 'Overview' },
-      'Design and analysis of a torque wrench with minimal deflection under load.',
+      'Design and analysis of a torque wrench with maximal deflection under load.',
       { h: 'Approach' },
       'Researched various materials and geometries. Checked the design with hand calculations and FEM analysis.',
       { photo: 'wrench-stress.jpg' },
